@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Rhymify: AI Song Generator</title>
+    <style>
+        :root {
+            --bg-color: #0d0d12;
+            --text-primary: #f8f9fa;
+            --text-secondary: #adb5bd;
+            --accent: #00d2ff;
+            --accent-secondary: #3a7bd5;
+            --surface: rgba(255, 255, 255, 0.03);
+            --surface-border: rgba(255, 255, 255, 0.08);
+            --glass-bg: rgba(15, 15, 25, 0.6);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+            background-image: radial-gradient(circle at top left, rgba(58, 123, 213, 0.15), transparent 400px),
+                              radial-gradient(circle at bottom right, rgba(0, 210, 255, 0.1), transparent 400px);
+            background-attachment: fixed;
+        }
+
+        .header {
+            position: sticky;
+            top: 0;
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--surface-border);
+            padding: 15px 20px;
+            display: flex;
+            justify-content: flex-end;
+            z-index: 100;
+        }
+
+        .lang-switch {
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            border-radius: 30px;
+            padding: 5px;
+            display: flex;
+            gap: 5px;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-secondary);
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .lang-btn.active {
+            background: linear-gradient(135deg, var(--accent-secondary), var(--accent));
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 210, 255, 0.3);
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 40px auto 80px auto;
+            padding: 50px;
+            background: var(--surface);
+            border: 1px solid var(--surface-border);
+            border-radius: 24px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 20px;
+                padding: 30px 20px;
+                border-radius: 16px;
+            }
+        }
+
+        .app-icon {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            display: inline-block;
+            background: linear-gradient(135deg, var(--accent-secondary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h1 {
+            color: var(--text-primary);
+            font-size: 2.5rem;
+            margin-top: 0;
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+        }
+
+        .last-updated {
+            color: var(--accent);
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 40px;
+            display: block;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            color: var(--text-primary);
+            font-size: 1.4rem;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--surface-border);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        p, ul {
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        strong {
+            color: #ffffff;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .contact-box {
+            background: rgba(0, 210, 255, 0.05);
+            border: 1px solid rgba(0, 210, 255, 0.2);
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 30px;
+        }
+
+        /* Language visibility classes */
+        .en-content, .vi-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .en-content.show, .vi-content.show {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="switchLang('en')" id="btn-en">English</button>
+            <button class="lang-btn" onclick="switchLang('vi')" id="btn-vi">Tiếng Việt</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- ENGLISH CONTENT -->
+        <div class="en-content show" id="content-en">
+            <div class="app-icon">🎵</div>
+            <h1>Privacy Policy</h1>
+            <span class="last-updated">Last Updated: June 8, 2026</span>
+
+            <p>Welcome to <strong>Rhymify: AI Song Generator</strong>. We respect your privacy and are committed to protecting your personal data. This Privacy Policy explains how your information is collected, used, and protected when you use our mobile application on Google Play.</p>
+
+            <h2>1. Information We Collect</h2>
+            <p>We practice strict data minimization. Our app does not require standard account registration (such as email or phone number). We collect only what is strictly necessary to provide our services:</p>
+            <ul>
+                <li><strong>Anonymous Device Identifiers:</strong> We generate and store a unique identifier based on your device to create an anonymous profile. This is solely used to manage your credit balance and synchronize your generated song history.</li>
+                <li><strong>User-Provided Content:</strong> The lyrics, text prompts, styles, and tags you type into the app to generate music are temporarily collected to process your request.</li>
+                <li><strong>Generated Media:</strong> The audio tracks and cover arts generated by AI based on your prompts are stored securely in our cloud database to allow you to replay and manage them in your personal library.</li>
+            </ul>
+
+            <h2>2. How We Use Your Information</h2>
+            <p>The collected data is utilized for the following core functionalities:</p>
+            <ul>
+                <li>To process and generate music tracks using Artificial Intelligence models.</li>
+                <li>To maintain and display your personal music library and manage your free or purchased credits.</li>
+                <li>To diagnose technical issues, monitor app stability, and improve user experience.</li>
+            </ul>
+
+            <h2>3. Third-Party Services & Data Sharing</h2>
+            <p>We do not sell, rent, or trade your data to advertisers. However, we utilize trusted third-party providers to operate our application:</p>
+            <ul>
+                <li><strong>Suno API:</strong> Your text prompts are securely transmitted to the Suno AI API to synthesize the audio files.</li>
+                <li><strong>Cloud Storage (Cloudflare R2):</strong> We use secure object storage to save the generated audio and image files.</li>
+                <li><strong>Google Play Billing:</strong> In the future, if you purchase additional credits, the transactions will be processed securely by Google Play. We do not have access to your credit card information.</li>
+            </ul>
+
+            <h2>4. Data Retention and Deletion</h2>
+            <p>Your generated content and device identifier are retained as long as necessary to provide you with the service. Because your account is strictly tied to your device without an email, uninstalling the app or clearing app data may permanently sever your access to your generated history and credits.</p>
+            <p>If you wish to request the manual deletion of your specific device identifier and associated data from our servers, please contact us using the information below.</p>
+
+            <h2>5. Children's Privacy</h2>
+            <p>Our application is not directed at children under the age of 13. We do not knowingly collect personal identifiable information from children under 13. If a parent or guardian becomes aware that their child has provided us with data without consent, please contact us, and we will take immediate steps to remove such information from our servers.</p>
+
+            <h2>6. Changes to This Privacy Policy</h2>
+            <p>We reserve the right to update this Privacy Policy at any time. Any changes will be reflected on this page along with an updated "Last Updated" date. We encourage you to review this page periodically to stay informed about how we protect your data.</p>
+
+            <div class="contact-box">
+                <h2>7. Contact Us</h2>
+                <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact us at:</p>
+                <p><strong>Email:</strong> support@rhymify.ai</p>
+                <p><strong>Developer:</strong> MinhDan</p>
+            </div>
+        </div>
+
+        <!-- VIETNAMESE CONTENT -->
+        <div class="vi-content" id="content-vi">
+            <div class="app-icon">🎵</div>
+            <h1>Chính sách Quyền riêng tư</h1>
+            <span class="last-updated">Cập nhật lần cuối: 08 Tháng 06, 2026</span>
+
+            <p>Chào mừng bạn đến với <strong>Rhymify: AI Song Generator</strong>. Chúng tôi tôn trọng quyền riêng tư của bạn và cam kết bảo vệ dữ liệu cá nhân của bạn. Chính sách này giải thích cách thức thông tin của bạn được thu thập, sử dụng và bảo vệ khi sử dụng ứng dụng của chúng tôi trên Google Play.</p>
+
+            <h2>1. Thông tin chúng tôi thu thập</h2>
+            <p>Chúng tôi áp dụng nguyên tắc tối giản dữ liệu. Ứng dụng không yêu cầu bạn tạo tài khoản bằng email hay số điện thoại. Chúng tôi chỉ thu thập những gì thực sự cần thiết:</p>
+            <ul>
+                <li><strong>Định danh thiết bị ẩn danh:</strong> Chúng tôi tạo và lưu trữ một mã định danh duy nhất dựa trên thiết bị của bạn để tạo hồ sơ ẩn danh. Điều này chỉ nhằm mục đích quản lý số dư Credits và đồng bộ hóa lịch sử bài hát của bạn.</li>
+                <li><strong>Nội dung do người dùng cung cấp:</strong> Lời bài hát, văn bản (prompt), phong cách nhạc mà bạn nhập vào ứng dụng được thu thập tạm thời để xử lý yêu cầu tạo nhạc của bạn.</li>
+                <li><strong>Tập tin được tạo ra:</strong> Các bản nhạc (audio) và ảnh bìa do AI tạo ra từ nội dung của bạn được lưu trữ an toàn trên máy chủ đám mây để bạn có thể nghe lại và quản lý trong thư viện cá nhân.</li>
+            </ul>
+
+            <h2>2. Cách chúng tôi sử dụng thông tin</h2>
+            <p>Dữ liệu được thu thập chỉ được sử dụng cho các tính năng cốt lõi sau:</p>
+            <ul>
+                <li>Để xử lý và tạo ra các bản nhạc thông qua mô hình Trí tuệ nhân tạo (AI).</li>
+                <li>Để duy trì, hiển thị thư viện nhạc cá nhân của bạn và quản lý số lượng Credits khả dụng.</li>
+                <li>Để chẩn đoán các lỗi kỹ thuật, giám sát sự ổn định và cải thiện trải nghiệm người dùng.</li>
+            </ul>
+
+            <h2>3. Chia sẻ dữ liệu & Bên thứ ba</h2>
+            <p>Chúng tôi KHÔNG bán, cho thuê hoặc trao đổi dữ liệu của bạn cho các nhà quảng cáo. Tuy nhiên, chúng tôi sử dụng các dịch vụ bên thứ ba đáng tin cậy để vận hành ứng dụng:</p>
+            <ul>
+                <li><strong>Suno API:</strong> Văn bản (prompt) của bạn được truyền đi một cách an toàn tới API của Suno AI để tổng hợp thành tập tin âm thanh.</li>
+                <li><strong>Lưu trữ đám mây (Cloudflare R2):</strong> Chúng tôi sử dụng dịch vụ lưu trữ để bảo quản các file âm thanh và hình ảnh được tạo ra.</li>
+                <li><strong>Google Play Billing:</strong> Trong tương lai, nếu bạn mua thêm Credits, giao dịch sẽ được xử lý bảo mật toàn toàn bởi Google Play. Chúng tôi không có quyền truy cập vào thông tin thẻ tín dụng của bạn.</li>
+            </ul>
+
+            <h2>4. Lưu trữ và Xóa dữ liệu</h2>
+            <p>Nội dung bạn tạo ra và mã định danh thiết bị được lưu trữ chừng nào còn cần thiết để cung cấp dịch vụ cho bạn. Vì tài khoản của bạn được gắn chặt với thiết bị mà không cần email, việc gỡ cài đặt ứng dụng hoặc xóa dữ liệu ứng dụng (Clear Data) có thể làm mất vĩnh viễn quyền truy cập vào lịch sử và Credits của bạn.</p>
+            <p>Nếu bạn muốn yêu cầu xóa thủ công mã định danh thiết bị và dữ liệu liên quan khỏi máy chủ của chúng tôi, vui lòng liên hệ theo thông tin bên dưới.</p>
+
+            <h2>5. Quyền riêng tư của Trẻ em</h2>
+            <p>Ứng dụng của chúng tôi không nhắm mục tiêu đến trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin nhận dạng cá nhân từ trẻ em dưới 13 tuổi. Nếu phụ huynh hoặc người giám hộ phát hiện con em mình đã cung cấp dữ liệu mà không có sự đồng ý, vui lòng liên hệ với chúng tôi để chúng tôi xóa bỏ lập tức.</p>
+
+            <h2>6. Thay đổi Chính sách</h2>
+            <p>Chúng tôi có quyền cập nhật Chính sách Quyền riêng tư này bất cứ lúc nào. Mọi thay đổi sẽ được cập nhật trên trang này kèm theo ngày "Cập nhật lần cuối". Chúng tôi khuyến khích bạn thường xuyên kiểm tra trang này để nắm bắt thông tin.</p>
+
+            <div class="contact-box">
+                <h2>7. Liên hệ với chúng tôi</h2>
+                <p>Nếu bạn có bất kỳ câu hỏi, thắc mắc hoặc yêu cầu nào về Chính sách này, vui lòng liên hệ với chúng tôi qua:</p>
+                <p><strong>Email:</strong> support@rhymify.ai</p>
+                <p><strong>Nhà phát triển:</strong> MinhDan</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            // Update buttons
+            document.getElementById('btn-en').classList.remove('active');
+            document.getElementById('btn-vi').classList.remove('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+
+            // Update content
+            document.getElementById('content-en').classList.remove('show');
+            document.getElementById('content-vi').classList.remove('show');
+            document.getElementById('content-' + lang).classList.add('show');
+            
+            // Scroll to top smoothly
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Initialize with English
+        document.addEventListener("DOMContentLoaded", () => {
+            switchLang('en');
+        });
+    </script>
+
+</body>
+</html>
